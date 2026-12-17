@@ -60,6 +60,8 @@
 ### <img src="https://media0.giphy.com/media/pylpD8AoQCf3CQ1oO2/giphy.gif" width=30 height=30> 开源项目 
 <img width="50%" align="right" height="auto" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huangyuanyin&layout=compact&theme=cobalt" />
 
+ 🌏 [Antigravity-ZH](https://github.com/huangyuanyin/ANTIGRAVITY-ZH) — 一键启用 macOS 版 Google Antigravity 内置的简体中文界面，保留原版应用签名。
+
  🧩 [vite-plugin-client-error-logger](https://github.com/huangyuanyin/vite-plugin-client-error-logger) — Vite 开发环境浏览器错误收集插件，自动采集运行时异常并写入本地日志。
 
  🔎 [vite-plugin-react-fiber-source](https://github.com/huangyuanyin/vite-plugin-react-fiber-source) — 为 React 19 开发运行时注入源码位置信息，辅助元素检查器与源码跳转。[技术说明](https://github.com/huangyuanyin/vite-plugin-react-fiber-source/blob/master/PLUGIN_SHARED.md)
@@ -74,7 +76,7 @@
  
  🔮 [为你的团队提供常用代码片段 - Vue-Snippets-VSCode](https://marketplace.visualstudio.com/items?itemName=huangyuanyin.Vue-Snippets-VSCode)
  
-[![vite-plugin-client-error-logger](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=vite-plugin-client-error-logger&theme=moltack)](https://github.com/huangyuanyin/vite-plugin-client-error-logger)
+[![Antigravity-ZH](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=ANTIGRAVITY-ZH&theme=moltack)](https://github.com/huangyuanyin/ANTIGRAVITY-ZH)
 [![hyy-vue3-mindMap](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=hyy-vue3-mindMap&theme=moltack)](https://github.com/huangyuanyin/hyy-vue3-mindMap)
 
 > ***I love to make friends. so if you want to say hi, I'll be happy to meet you more!😊***
