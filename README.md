@@ -76,8 +76,8 @@
  
  🔮 [为你的团队提供常用代码片段 - Vue-Snippets-VSCode](https://marketplace.visualstudio.com/items?itemName=huangyuanyin.Vue-Snippets-VSCode)
  
-[![Antigravity-ZH](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=ANTIGRAVITY-ZH&theme=moltack)](https://github.com/huangyuanyin/ANTIGRAVITY-ZH)
-[![hyy-vue3-mindMap](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=hyy-vue3-mindMap&theme=moltack)](https://github.com/huangyuanyin/hyy-vue3-mindMap)
+[![Antigravity-ZH](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=ANTIGRAVITY-ZH&theme=moltack&description_lines_count=3)](https://github.com/huangyuanyin/ANTIGRAVITY-ZH)
+[![hyy-vue3-mindMap](https://github-readme-stats.vercel.app/api/pin/?username=huangyuanyin&repo=hyy-vue3-mindMap&theme=moltack&description_lines_count=3)](https://github.com/huangyuanyin/hyy-vue3-mindMap)
 
 > ***I love to make friends. so if you want to say hi, I'll be happy to meet you more!😊***
 
